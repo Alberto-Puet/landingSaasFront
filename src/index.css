@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#0b0d14] text-white font-sans antialiased;
+  }
+
+  /* Títulos con fuente de marca, tracking ajustado para verse premium */
+  h1, h2, h3, h4 {
+    @apply font-heading font-extrabold tracking-tighter;
+  }
+
+  /* Párrafos y etiquetas con fuente de lectura clara */
+  p, span, label, input, select {
+    @apply font-sans tracking-normal;
+  }
+
+  /* Fix para que el navbar fijo no tape la sección al hacer scroll */
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+}
+
+/* --- Animaciones y Utilidades --- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out;
+}
