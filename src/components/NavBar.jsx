@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { HiOutlineMenu, HiOutlineX } from "react-icons/hi";
-import { HiMiniSquare3Stack3D } from "react-icons/hi2";
-
+import ticketLogo from '../assets/ticketLogo.webp'
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -37,12 +36,19 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
 
         {/* LOGO */}
-        <a href="/">
-          <div className="text-xl font-semibold flex items-center gap-2 tracking-tight">
-          <HiMiniSquare3Stack3D className="text-blue-500" />
-          <span className="text-white">Pedidos<span className="text-blue-500">360</span></span>
-        </div>
-        </a>
+<a href="/">
+  <div className="text-xl font-semibold flex items-center gap-2 tracking-tight">
+    {/* Reemplazamos el icono por tu imagen de logo */}
+    <img 
+      src={ticketLogo} 
+      alt="Logo Pedidos360" 
+      className="w-8 h-8 object-contain" 
+    />
+    <span className="text-white">
+      Pedidos<span className="text-blue-500">360</span>
+    </span>
+  </div>
+</a>
 
         {/* DESKTOP LINKS */}
         <div className="hidden md:flex items-center gap-8 text-sm text-gray-300">
