@@ -37,14 +37,14 @@ export default function Audience() {
         <div className="absolute inset-y-0 left-0 w-24 sm:w-48 bg-gradient-to-r from-[#0a0a0a] to-transparent z-10 pointer-events-none"></div>
         <div className="absolute inset-y-0 right-0 w-24 sm:w-48 bg-gradient-to-l from-[#0a0a0a] to-transparent z-10 pointer-events-none"></div>
 
-        {/* Fila de Cards con Animación */}
+        {/* Fila de Cards con Animación Continua */}
         <div className="flex animate-infinite-scroll whitespace-nowrap">
           {displayBusinesses.map((item, i) => {
             const Icon = item.icon;
             return (
               <div
                 key={i}
-                className="flex-shrink-0 w-44 h-40 mx-4 bg-[#111827] rounded-[2rem] border border-white/5 flex flex-col items-center justify-center transition-transform duration-300 hover:scale-105 hover:border-blue-500/30"
+                className="flex-shrink-0 w-44 h-40 mx-4 bg-[#111827] rounded-[2rem] border border-white/5 flex flex-col items-center justify-center transition-colors duration-300 hover:border-blue-500/50"
               >
                 <div className="bg-blue-600/10 p-4 rounded-2xl mb-3">
                   <Icon className="text-blue-500 text-3xl" />
@@ -71,12 +71,9 @@ export default function Audience() {
         .animate-infinite-scroll {
           display: flex;
           width: max-content;
-          animation: infinite-scroll 30s linear infinite;
+          animation: infinite-scroll 35s linear infinite;
         }
-        /* Pausa suave al pasar el mouse */
-        .animate-infinite-scroll:hover {
-          animation-play-state: paused;
-        }
+        /* Eliminamos animation-play-state: paused para que no se detenga */
       `}</style>
     </section>
   );
