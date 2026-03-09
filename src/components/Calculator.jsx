@@ -163,7 +163,7 @@ export default function Calculator() {
             <button onClick={() => setShowModal(false)} className="absolute top-4 right-4 text-gray-500 hover:text-white p-2">✕</button>
 
             <div className="text-center mb-8">
-              <h3 className="text-2xl font-bold text-white mb-2 tracking-tight italic uppercase">Impacto en tu {category}</h3>
+              <h3 className="text-2xl font-bold text-white mb-2 tracking-tight italic uppercase">Impacto en tu negocio</h3>
               <div className="bg-blue-500/10 border border-blue-500/20 rounded-xl p-3 inline-block">
                 <p className="text-blue-400 text-[10px] font-bold uppercase tracking-widest leading-relaxed">
                   📧 Te avisaremos por email cuando tu solución esté lista
