@@ -30,25 +30,25 @@ export default function ComparisonSection() {
 
               <div className="flex items-center gap-2 text-red-400 font-medium mb-8">
                 <FaClockRotateLeft />
-                Hoy (Manual)
+                Hoy (Gestión Manual)
               </div>
 
               <ul className="space-y-6 text-gray-400 text-sm sm:text-base">
                 <li className="flex items-start gap-3">
                   <RxCross1 className="text-red-500 mt-1" />
-                  El cliente espera a que alguien lea su WhatsApp.
+                  El cliente espera horas a que alguien lea su mensaje.
                 </li>
                 <li className="flex items-start gap-3">
                   <RxCross1 className="text-red-500 mt-1" />
-                  Tu equipo transcribe el pedido a mano.
+                  Carga manual de pedidos con alto riesgo de error.
                 </li>
                 <li className="flex items-start gap-3">
                   <RxCross1 className="text-red-500 mt-1" />
-                  Confusión en métodos de pago y envío.
+                  Consultas constantes por stock, precios y envíos.
                 </li>
                 <li className="flex items-start gap-3">
                   <RxCross1 className="text-red-500 mt-1" />
-                  No tienes base de datos de clientes.
+                  Información dispersa sin historial real de ventas.
                 </li>
               </ul>
             </div>
@@ -58,25 +58,25 @@ export default function ComparisonSection() {
 
               <div className="flex items-center gap-2 text-blue-300 font-medium mb-8">
                 <HiSparkles />
-                Con Order360
+                Con Pedidos360
               </div>
 
               <ul className="space-y-6 text-gray-200 text-sm sm:text-base">
                 <li className="flex items-start gap-3">
                   <FaCircleCheck className="text-green-400 mt-1" />
-                  Pedido en 40 segundos vía Web App.
+                  Autogestión de pedidos vía Web App en segundos.
                 </li>
                 <li className="flex items-start gap-3">
                   <FaCircleCheck className="text-green-400 mt-1" />
-                  Impresión automática en cocina.
+                  Recepción de órdenes organizada y lista para despacho.
                 </li>
                 <li className="flex items-start gap-3">
                   <FaCircleCheck className="text-green-400 mt-1" />
-                  Cobros y logística automatizados.
+                  Control automatizado de pagos y logística de entrega.
                 </li>
                 <li className="flex items-start gap-3">
                   <FaCircleCheck className="text-green-400 mt-1" />
-                  Dashboard con datos en tiempo real.
+                  Base de datos y analíticas para hacer crecer tu negocio.
                 </li>
               </ul>
 

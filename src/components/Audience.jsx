@@ -22,7 +22,7 @@ export default function Audience() {
   return (
     <section id="publico" className="py-24 text-center pt-32 overflow-hidden ">
       <div className="max-w-6xl mx-auto px-6 mb-16">
-        <h2 className="text-3xl md:text-4xl font-semibold text-white uppercase italic tracking-tighter">
+        <h2 className="text-3xl md:text-4xl tracking-normal font-semibold text-white uppercase italic">
           Ideal para negocios locales
         </h2>
         <p className="text-gray-400 mt-3 max-w-xl mx-auto text-sm">

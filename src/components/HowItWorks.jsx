@@ -6,18 +6,18 @@ export default function Workflow() {
   const steps = [
     {
       icon: MdAdsClick,
-      title: "El cliente hace el pedido",
-      desc: "Desde un QR o link directo. Sin mensajes interminables ni confusiones.",
+      title: "El cliente autogestiona su pedido",
+      desc: "Acceso vía QR o link directo. Sin audios interminables ni errores por mala interpretación de mensajes.",
     },
     {
       icon: TiPrinter,
-      title: "El pedido llega claro y ordenado",
-      desc: "Información estructurada, sin errores manuales ni reinterpretaciones.",
+      title: "Recibís información estructurada",
+      desc: "Los datos llegan listos para procesar, eliminando la carga manual y las dudas sobre stock o precios.",
     },
     {
       icon: FaTruck,
-      title: "Tu equipo solo ejecuta",
-      desc: "Menos fricción, menos dudas, más velocidad en cocina y despacho.",
+      title: "Tu equipo solo se enfoca en preparar",
+      desc: "Menos fricción administrativa y más velocidad en el armado de paquetes y despacho logístico.",
     },
   ];
 
@@ -31,12 +31,12 @@ export default function Workflow() {
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-semibold leading-tight">
-            Un flujo simple. Sin caos. Sin WhatsApp saturado.
+            Un flujo optimizado. Sin caos. Sin canales saturados.
           </h2>
 
           <p className="text-gray-400 mt-5 text-base md:text-lg leading-relaxed">
-            La idea es eliminar fricción en cada paso del proceso de pedido.
-            Desde que el cliente ordena hasta que el producto se entrega.
+            Eliminamos la fricción en cada etapa de la venta. 
+            Desde que el cliente elige el producto hasta que sale de tu local hacia su destino.
           </p>
         </div>
 
@@ -66,7 +66,7 @@ export default function Workflow() {
                   </div>
 
                   <div className="mt-6">
-                    <h3 className="font-semibold text-lg">
+                    <h3 className="font-semibold text-lg tracking-normal">
                       {step.title}
                     </h3>
                     <p className="text-gray-400 text-sm mt-3 max-w-xs">
@@ -84,7 +84,7 @@ export default function Workflow() {
         {/* Cierre conceptual (sin CTA) */}
         <div className="mt-24 max-w-3xl mx-auto text-center">
           <p className="text-blue-400 text-lg md:text-xl font-medium">
-            Menos errores. Más claridad. Más rentabilidad.
+            Menos tiempo en el teléfono. Más órdenes procesadas. Mayor margen real.
           </p>
         </div>
 
